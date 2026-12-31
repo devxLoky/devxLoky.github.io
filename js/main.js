@@ -5,7 +5,7 @@ const juegos = [
     titulo: 'Pixel Adventure Online',
     descripcion: 'Mi primer proyecto: una aventura online con estética pixel art.',
     imagen: 'img/pixel-adventure.jpg',
-    estado: 'pubicado',
+    estado: 'publicado',
     descarga: 'https://download941.mediafire.com/bljhmdkmifygdzb_FRB7AgAGrowRQdX4XgIUzfMK2kaSyjAI-ZvjAtlQoexMZwTmNOdzYLKX3U7jSYrBY0CBMgCFCHNqkGm--CRqHpoLzl-Pf8DtBCKX_AtFjY-6daQrVvrSDLMHRk9wY8xJZ60XXt7YEr3mJu1TKrS2GERNBOvj3eC2/scy1j0nsy9iea9k/Pixel+Adventure.apk'
   }
 ];
