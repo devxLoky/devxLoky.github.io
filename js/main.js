@@ -6,7 +6,7 @@ const juegos = [
     descripcion: 'Mi primer proyecto: una aventura online con estética pixel art.',
     imagen: 'img/pixel-adventure.jpg',
     estado: 'publicado',
-    descarga: 'https://download1514.mediafire.com/aw4ow641oeugh50X0da1J8QCtjbVlfSoGl_0gGCRx5DQERD2uxZ-ht98YwqcWwo8dzptu7QlzqwTks37vZzEPkXCadvxIwxQYRmcQaeWri3xhC4RtEx--u1_Y2PIZu3YsdBrCK-T11bEAubleF3bsI9QNod6RW6lMdcKO6dYwkf0bav4/scy1j0nsy9iea9k/Pixel+Adventure.apk'
+    descarga: 'https://download1582.mediafire.com/dwx4qvmnzpqgTLEEclyqDLwpHdZX8L2_pSwViHmPrpDojnfIpjUlswNL11mrQjx15hmIY5O2YVvoJAyKoH4PTpTBioiGmL2owCzYEZ204-epc1vLz-oYs2g6qQsTZEIo55Mllrm7QuuS8WeMzEC_xGk5sX267FXv1_VQPVC6ObyC6Rzz/scy1j0nsy9iea9k/Pixel+Adventure.apk'
   }
 ];
 
